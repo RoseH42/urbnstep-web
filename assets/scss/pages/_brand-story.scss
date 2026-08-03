@@ -1,0 +1,92 @@
+
+.brand-story-hero {
+    width: 100%;
+    height: 400px;
+    background-image: url(https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week1/hero.png?raw=true);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    @include mobile {
+        height: 240px;
+        background-image:
+            linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+            url(https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/hero-sm.png?raw=true);
+    }
+
+    .brand-story-title {
+    color: $color-neutral-0;
+    text-align: center;
+    }
+}
+
+.brand-story-quote {
+    padding: 32px;
+    text-align: center;
+    background: $color-primary-100;
+    border-radius: $radius-sm;
+
+    @include mobile {
+        padding: 24px;
+        text-align: left;
+    }
+}
+
+.brand-history {
+    li::before {
+        content: "•";
+    }
+
+    .history-year {
+        margin-right: 8px;
+    }
+
+    .history-event {
+        padding-left: 8px;
+        border-left: 1px solid $color-neutral-900;
+    }
+    
+    .history-item-mb {
+        @include mobile {
+            padding-left: 16px;
+            text-indent: -16px;
+        }
+    }
+}
+
+.concept-item {
+    border-left: 3px solid $color-neutral-300;
+}
+
+.feature-list {
+    a {
+        color: $color-primary-400;
+
+        &:hover {
+            color: $color-primary-500;
+        }
+
+        &:focus-visible .feature-text {
+            color: $color-primary-500; 
+            border-width: 2px;
+
+        }
+    }
+
+    .arrow-icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .feature-text {
+        border-bottom: 1px solid $color-primary-400;
+    }
+}
+
+
+
+

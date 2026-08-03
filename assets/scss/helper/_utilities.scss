@@ -1,0 +1,398 @@
+
+.ml-4 {
+    margin-left: $spacing-xxs;
+}
+
+.mr-4 {
+    margin-right: $spacing-xxs;
+}
+
+.mr-8 {
+    margin-right: $spacing-xs;
+}
+
+.mr-12 {
+    margin-right: $spacing-s;
+}
+
+.mr-16 {
+    margin-right: $spacing-m;
+}
+
+.mr-24 {
+    margin-right: $spacing-l;
+}
+
+.mb-4 {
+    margin-bottom: $spacing-xxs;
+}
+
+.mb-8 {
+    margin-bottom: $spacing-xs;
+}
+
+.mb-12 {
+    margin-bottom: $spacing-s;
+}
+
+.mb-16 {
+    margin-bottom: $spacing-m;
+}
+
+.mb-24 {
+    margin-bottom: $spacing-l;
+}
+
+.mb-32 {
+    margin-bottom: $spacing-xl;
+}
+
+.mb-40 {
+    margin-bottom: $spacing-2xl;
+}
+
+.mb-48 {
+    margin-bottom: $spacing-3xl;
+}
+
+.mt-40 {
+    margin-top: $spacing-2xl;
+}
+
+.mt-48 {
+    margin-top: $spacing-3xl;
+}
+
+.my-48 {
+    margin-top: $spacing-3xl;
+    margin-bottom: $spacing-3xl;
+}
+
+.p-16 {
+    padding: $spacing-m;
+}
+
+.py-8 {
+    padding-top: $spacing-xs;
+    padding-bottom: $spacing-xs;
+}
+
+.py-12 {
+    padding-top: $spacing-s;
+    padding-bottom: $spacing-s;
+}
+
+.py-16 {
+    padding-top: $spacing-m;
+    padding-bottom: $spacing-m;
+}
+
+.py-24 {
+    padding-top: $spacing-l;
+    padding-bottom: $spacing-l;
+}
+
+.py-32 {
+    padding-top: $spacing-xl;
+    padding-bottom: $spacing-xl;
+}
+
+.py-48 {
+    padding-top: $spacing-3xl;
+    padding-bottom: $spacing-3xl;
+}
+
+.py-64 {
+    padding-top: $spacing-5xl;
+    padding-bottom: $spacing-5xl;
+}
+
+.pl-12 {
+    padding-left: $spacing-s;
+}
+
+.pr-24 {
+    padding-right: $spacing-l;
+}
+
+.pb-3 {
+    padding-bottom: 3px;
+}
+
+.pb-32 {
+    padding-bottom: $spacing-xl;
+}
+
+.pt-32 {
+    padding-top: $spacing-xl;
+}
+
+.pt-40 {
+    padding-top: $spacing-2xl;
+}
+
+.pt-48 {
+    padding-top: $spacing-3xl;
+}
+
+.gap-8 {
+    gap: $spacing-xs;
+}
+
+.gap-12 {
+    gap: $spacing-s;
+}
+
+.gap-16 {
+    gap: $spacing-m;
+}
+
+.gap-24 {
+    gap: $spacing-l;
+}
+
+.gap-32 {
+    gap: $spacing-xl;
+}
+
+.gap-40 {
+    gap: $spacing-2xl;
+}
+
+.gap-48 {
+    gap: $spacing-3xl;
+}
+
+.w-half {
+    width: 50%;
+}
+
+.w-full {
+    width: 100%;
+}
+
+.ml-auto {
+    margin-left: auto;
+}
+
+.d-none {
+    display: none;
+}
+
+.d-block {
+    display: block;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.f-wrap {
+    flex-wrap: wrap;
+}
+
+.f-col {
+    flex-direction: column;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+.justify-content-between {
+    justify-content: space-between;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+.divider {
+    border-bottom: 1px solid $color-neutral-300;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-on-dark {
+    color: $text-on-dark;
+}
+
+.text-highlight {
+    color: $text-highlight;
+}
+
+.text-secondary {
+    color: $color-neutral-600;
+}
+
+.text-primary-300 {
+    color: $color-primary-300;
+}
+
+.text-neutral-500 {
+    color: $color-neutral-500;
+}
+
+.text-danger-300 {
+    color: $color-functional-danger-300;
+}
+
+.bg-neutral-100 {
+    background: $color-neutral-100;
+}
+
+.bg-primary-100 {
+    background: $color-primary-100;
+}
+
+.bg-primary-200 {
+    background: $color-primary-200;
+}
+
+.bg-primary-300 {
+    background: $color-primary-300;
+}
+
+.rounded-circle {
+    border-radius: 1000px;
+}
+
+
+@media (max-width: 991px) {
+    .d-lg-none {
+        display: none;
+    }
+
+    .d-lg-block {
+        display: block;
+    }
+}
+
+
+// md = mobile breakpoint (max-width: 767px)
+// 若未來新增 sm/lg，再重新調整 breakpoint 命名
+
+@media (max-width: 767px) {
+    .mr-md-16 {
+    margin-right: 16px;
+    }
+
+    .mt-md-24 {
+        margin-top: 24px;
+    }    
+
+    .mt-md-32 {
+        margin-top: 32px;
+    }    
+
+    .mb-md-0 {
+        margin-bottom: 0px;
+    }
+
+    .mb-md-8 {
+        margin-bottom: 8px;
+    }
+
+    .mb-md-12 {
+        margin-bottom: 12px;
+    }    
+
+    .mb-md-16 {
+        margin-bottom: 16px;
+    }
+
+    .mb-md-24 {
+        margin-bottom: 24px;
+    }
+
+    .mb-md-32 {
+        margin-bottom: 32px;
+    }
+
+    .my-md-24 {
+        margin-top: 24px;
+        margin-bottom: 24px;
+    }
+
+    .px-md-12 {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .py-md-0 {
+        padding-top: 0px;
+        padding-bottom: 0px;
+    }
+
+    .py-md-12 {
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .py-md-16 {
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+
+    .py-md-24 {
+        padding-top: 24px;
+        padding-bottom: 24px;
+    }    
+
+    .py-md-32 {
+        padding-top: 32px;
+        padding-bottom: 32px;
+    }
+
+    .py-md-40 {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .pt-md-32 {
+        padding-top: 32px;
+    }
+
+    .gap-md-4 {
+        gap: 4px;
+    }
+
+    .gap-md-8 {
+        gap: 8px;
+    }
+
+    .gap-md-32 {
+        gap: 32px;
+    }    
+    
+    .w-md-half {
+        width: 50%;
+    }
+
+    .w-md-full {
+        width: 100%;
+    }
+
+    .ml-md-0 {
+        margin-left: 0;
+    }
+
+    .d-md-none {
+        display: none;
+    }
+
+    .d-md-block {
+        display: block;
+    }
+
+    .d-md-flex {
+        display: flex;
+    }
+
+    .f-md-col {
+        flex-direction: column;
+    }
+    
+}

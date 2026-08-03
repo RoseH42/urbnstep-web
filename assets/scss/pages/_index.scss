@@ -1,0 +1,267 @@
+
+.hero {
+    position: relative;
+    min-height: 800px;    
+    background-image: url(https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/banner.png?raw=true);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    @include mobile {
+        min-height: 480px;
+        background-image: url(https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/banner-sm.png?raw=true);
+    }
+
+    &-content {
+        position: absolute;
+        top: 289px;
+        left: 200px;
+
+        @include mobile {
+            inset: 0;
+            padding: 0px 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+    }
+}
+
+.new-arrival {
+    &-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 24px;
+
+        @include mobile {
+            column-gap: 12px;
+        }
+    }
+
+    &-card {
+        img {
+            transition: 0.6s;
+        }
+
+        &:hover img {
+            opacity: 0.8;
+        }
+    }
+}
+
+.best-seller {
+    &-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        column-gap: 24px;
+
+        @include tablet {
+            display: flex;
+            gap: 16px;
+            overflow: auto;
+            scrollbar-width: none;  // Firefox
+
+            &::-webkit-scrollbar {
+                display: none;  // Chrome / Safari
+            }
+        }
+    }
+
+    &-card {
+        @include mobile {
+            flex: 0 0 300px;
+        }
+    }
+    
+    &-image {
+        position: relative;
+
+        img {
+            transition: 0.6s;
+        }
+
+        &:hover img {
+            opacity: 0.7;
+        }
+
+        .best-badge {
+            font-size: 14px;
+            font-weight: 500;
+            padding: 8px 12px;
+            color: $color-primary-400;
+            background: $color-primary-100;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }   
+    }
+}
+
+.collaboration {
+    height: 470px;
+    background-image: url(https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/banner-co-branded.png?raw=true);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &-wrapper {
+        position: relative;
+
+        .star-icon {
+            width: 48px;
+            height: 48px;
+            position: absolute;
+            top: 70px;
+            left: 280px;
+
+            @include mobile {
+                top: 30px;
+                left: -32px;                
+            }
+        }
+
+        .sparkle-icon {
+            width: 76px;
+            height: 64px;
+            position: absolute;
+            bottom: 145px;
+            right: 305px;
+
+            @include mobile {
+                bottom: 120px;
+                right: -40px;
+            }
+        }
+    }
+
+    &-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 100px 0px;
+        position: relative;
+
+        @include mobile {
+            padding-top: 64px;
+            padding-bottom: 64px;            
+        }
+
+        button {
+            margin: 48px auto 0px auto;
+
+            @include mobile{
+                margin-top: 32px;
+            }
+        }
+    }
+
+    .swiper {
+        width: 100%;
+        height: 470px;
+
+        &-pagination-bullet {
+            width: 8px;
+            height: 8px;
+            background-color: $color-neutral-400;
+            opacity: 1.5;
+            border-radius: 999px;
+
+            &-active {
+                width: 24px;
+                background-color: $color-neutral-600;
+            }
+        }
+    }   
+}
+
+.shop-by-series {
+    &-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        column-gap: 24px;
+
+        @include tablet {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+    }
+
+    &-image {
+        position: relative;
+
+        .overlay {
+            position: absolute;
+            inset: 0;   //全部數值為 0
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .h3 {
+            transition: color 0.6s;
+        }
+
+        &:hover .h3 {
+            color: $color-primary-300;
+        }
+    }
+
+    &-content {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: $color-neutral-0;
+
+        position: absolute;
+        inset: 0;
+        z-index: 2;
+    }
+}
+
+@media (max-width: 1200px) {
+    .shop-by-series-content .h3 {
+        font-size: 24px;
+    }
+}
+
+.outfit-gallery {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+
+    @include mobile {
+        display: flex;
+        gap: 16px;
+        overflow-x: auto;
+        scrollbar-width: none; // Firefox
+
+        &::-webkit-scrollbar {
+        display: none; // Chrome / Safari
+        }
+
+        li {
+            flex: 0 0 300px;
+        }
+    }
+}
+
+.outfit-gallery-item {
+    &-left-lg {
+        grid-column: 1 / span 2;    // 第 1 欄，往右佔 2 格
+        grid-row: 2 / span 2;       // 第 2 列，往下佔 2 格         
+    }
+
+    &-right-lg {
+        grid-column: 5 / span 2;    // 第 5 欄，往右佔 2 格
+        grid-row: 1 / span 2;       // 第 1 列，往下佔 2 格
+    }
+}
