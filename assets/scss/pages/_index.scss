@@ -31,10 +31,10 @@
     &-grid {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
-        column-gap: 24px;
+        gap: 40px 24px;
 
         @include mobile {
-            column-gap: 12px;
+            gap: 24px 12px;
         }
     }
 
@@ -83,19 +83,20 @@
         &:hover img {
             opacity: 0.7;
         }
-
-        .best-badge {
-            font-size: 14px;
-            font-weight: 500;
-            padding: 8px 12px;
-            color: $color-primary-400;
-            background: $color-primary-100;
-            position: absolute;
-            top: 0;
-            left: 0;
-            z-index: 1;
-        }   
     }
+
+    .best-badge {
+        font-size: 14px;
+        font-weight: 500;
+        padding: 8px 12px;
+        color: $color-primary-400;
+        background: $color-primary-100;
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 1;
+    }  
+    
 }
 
 .collaboration {
@@ -224,12 +225,6 @@
         position: absolute;
         inset: 0;
         z-index: 2;
-    }
-}
-
-@media (max-width: 1200px) {
-    .shop-by-series-content .h3 {
-        font-size: 24px;
     }
 }
 

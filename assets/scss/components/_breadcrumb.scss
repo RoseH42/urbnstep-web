@@ -1,12 +1,8 @@
 
 .breadcrumb {
-    a {
-        color: $text-secondary;
-        
-        &:hover {
+    a:hover {
             color: $text-highlight;
         }
-    }
     
     @include mobile {
         font-size: 14px;

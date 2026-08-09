@@ -12,6 +12,7 @@
 
     &.active a {
         color: $text-highlight;
+        pointer-events: none;
     }
 }
 
